@@ -41,7 +41,6 @@
 | ------------------ | -------------------------------------------------------------------------------------------- | ------------------ |
 | **微软应用商店**   | [下载](https://apps.microsoft.com/detail/9ncfn17f3lxj)                                       | **推荐**，自动更新 |
 | **Github Release** | [下载](https://github.com/LanZhan-Harmony/WindowsMusicPlayer-TheUntamedMusicPlayer/releases) | 手动下载安装包     |
-| **123 云盘**       | [下载](https://www.123865.com/s/yvXSVv-j2mFd)                                                | 国内镜像源         |
 
 ### 选择合适的版本
 
